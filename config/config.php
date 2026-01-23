@@ -9,7 +9,7 @@
 define('DB_HOST', 'localhost');
 define('DB_NAME', 'attendance_tracker');
 define('DB_USER', 'attendance_user');  // MySQL username
-define('DB_PASS', 'attendance_pass123');      // MySQL password
+define('DB_PASS', 'attendance_pass');      // MySQL password
 define('DB_CHARSET', 'utf8mb4');
 
 // Application Settings
